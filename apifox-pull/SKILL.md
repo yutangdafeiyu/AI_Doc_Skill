@@ -18,7 +18,7 @@ description: Generates API files via npm run api per project name and commits re
 ## 项目名称解析
 
 - 用户输入中必须包含“当前项目名称”，作为后续执行目录与 git 操作的唯一依据
-- 项目名称匹配规则：优先匹配仓库一级目录，其次匹配 `components/<项目名>`
+- 项目名称匹配规则：优先匹配 `components/<项目名>`，其次匹配仓库一级目录
 - 若无法定位项目目录，必须停止执行并提示用户提供正确项目名称
 
 ## 目标
